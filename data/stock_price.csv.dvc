@@ -1,0 +1,5 @@
+outs:
+- md5: 304d5ad0f0610ad5dc9fa0fc4d96df5a
+  size: 24210279
+  hash: md5
+  path: stock_price.csv
